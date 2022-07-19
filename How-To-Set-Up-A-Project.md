@@ -28,3 +28,7 @@ SFDX: Authorize an org
 
 <p align="center"><img width="386" alt="login_page" src="https://user-images.githubusercontent.com/89274213/179782004-99abc85d-ee95-4f9e-a17d-226d9b7c89ad.png"></p><br>
 
+**Deploy Source To Org**<br>
+Right-click on `force-app` directory and choose `SFDX: Deploy source to org` command to push app on your instance.
+<p align="center"><img width="564" alt="deploy_source" src="https://user-images.githubusercontent.com/89274213/179796883-ecd39346-0f6e-4d86-9b1c-e9f403a47690.png"></p><br>
+
