@@ -1,8 +1,8 @@
 # Set up feature branch
-Click on `main` and write name for a new branch. Your branch should always have the same name as ticket, which you are working on
+Click on `main` and write name for a new branch. Your branch should always have the same name as ticket, which you are working on.
 <p align="center"><img width="721" alt="command_palette" src="https://user-images.githubusercontent.com/89274213/179800895-76d6de53-fde2-402e-bac4-7b789b1b3649.png"></p><br>
 
-# Fork
+## Fork
 **Fetch to download contents from a remote repository** <br>
 Press `Command + O` on Mac (`Ctrl + O` on Windows) and open `property-management` folder. Click to `Fetch button` on navigation bar.
 
@@ -24,9 +24,14 @@ Select all your files, you need to push and click on `Stage button`. Write a des
 Don't forget to click to `Push button` on navigation bar.
 <p align="center"><img width="721" alt="command_palette" src="https://user-images.githubusercontent.com/89274213/179859100-d1e6d2ed-6f50-444c-9efb-e074478b82d5.png"></p><br>
 
+# Pull-request
+You should see notification on project's repository. Click to `Compare & pull-request` and create a [pull-request](https://www.atlassian.com/git/tutorials/making-a-pull-request). 
 <p align="center"><img width="721" alt="command_palette" src="https://user-images.githubusercontent.com/89274213/179859595-55e5cb35-ae24-4a67-a627-6972b62d9953.png"></p><br>
 
-Give the same name as ticket for a pull-request title. Click to 'No one-assign yourself' text to assign yourself, then click to wheel right to Reviewers to assign review for pull-request.
+Give the same name as ticket for a pull-request title. Click to 'No one-assign yourself' text to assign yourself, then click to wheel right to Reviewers to assign reviewer for pull-request.
 <p align="center"><img width="721" alt="command_palette" src="https://user-images.githubusercontent.com/89274213/179859913-93bc9220-a18e-42f8-870c-39bd4071b07c.png"></p><br>
 
+## Merge
+Wait for an approval from a reviewer before merging your changes into `main` branch.
+<p align="center"><img width="910" alt="PR-REVIEW" src="https://user-images.githubusercontent.com/89274213/179863411-1bb06b4f-d1b1-4065-ab16-a0fc627e7188.png"></p><br>
 
