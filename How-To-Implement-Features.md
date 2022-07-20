@@ -35,3 +35,9 @@ Give the same name as ticket for a pull-request title. Click to 'No one-assign y
 Wait for an approval from a reviewer before merging your changes into `main` branch.
 <p align="center"><img width="910" alt="PR-REVIEW" src="https://user-images.githubusercontent.com/89274213/179863411-1bb06b4f-d1b1-4065-ab16-a0fc627e7188.png"></p><br>
 
+Once you get approve you, merge your changes to `main` branch.
+<p align="center"><img width="910" alt="PR-REVIEW" src="https://user-images.githubusercontent.com/89274213/180029516-9ecabd03-72ec-429c-b320-f82f930da285.png"></p><br>
+
+Your changes are prepared to deploy. **Do not delete** your branch.
+<p align="center"><img width="910" alt="PR-REVIEW" src="https://user-images.githubusercontent.com/89274213/180030215-0416cf50-cebf-4785-8465-a1dfc3e77e7b.png"></p><br>
+
